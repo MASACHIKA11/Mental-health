@@ -1,0 +1,9 @@
+# Web API dependencies. Existing ML dependencies are intentionally unchanged.
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Optional local VQA service (loaded only on the first /vqa request).
+transformers>=4.57,<5
+accelerate>=1.0
+num2words>=0.5.14
